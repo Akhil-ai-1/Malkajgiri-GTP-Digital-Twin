@@ -1,0 +1,13 @@
+Scenario,Strategy,Targeted_Clusters,Completed_Feasible_Trips,Theoretical_Violating_Trips_Excluded,Blocked_By_Hard_Route_Constraints,Blocked_By_Facility_or_Fleet_Cap,Total_Demand_Tonnes,Feasible_Collected_Tonnes,Unserved_or_Deferred_Tonnes,Feasible_Service_Coverage_Pct,Fleet_Utilisation_Pct,Feasible_RoundTrip_Dist_km,Feasible_RoundTrip_ETA_min,Theoretical_Violating_Dist_km,Constraint_Violations_On_Theoretical_Paths,Dist_per_Feasible_Tonne_km,Est_Feasible_Fuel_Litres,Est_Feasible_CO2_kg,Mean_Feasible_Corridor_Risk_Pct,GHK_BioWtE_Remaining_Cap_t,KSR_EWaste_Remaining_Cap_t,KSR_HazMat_Remaining_Cap_t
+Scenario 1: Normal Weekday,"1_Conventional_Baseline (All Nodes, Model A)",12,8,1,0,3,135.21,82.74,52.47,61.2,61.3,285.66,406.9,36.56,4,3.45,81.6,218.7,16.6,39.88,3.34,9.04
+Scenario 1: Normal Weekday,"2_Digital_Twin_Equal_Service (All Nodes, Model C)",12,8,0,0,4,135.21,88.47,46.74,65.4,65.5,288.88,369.8,0.0,0,3.27,82.5,221.2,15.8,39.88,3.34,3.31
+Scenario 1: Normal Weekday,"3_Digital_Twin_Predictive_Triage (Risk>=0.45, Model C)",5,5,0,0,0,135.21,56.81,78.4,42.0,42.1,173.76,225.3,0.0,0,3.06,49.6,133.1,18.9,39.88,35.0,3.31
+Scenario 2: Monsoon Disruption,"1_Conventional_Baseline (All Nodes, Model A)",12,7,3,0,2,135.21,71.26,63.95,52.7,52.8,207.02,271.1,132.48,12,2.91,59.1,158.5,21.9,39.88,14.82,9.04
+Scenario 2: Monsoon Disruption,"2_Digital_Twin_Equal_Service (All Nodes, Model C)",12,8,0,0,4,135.21,88.47,46.74,65.4,65.5,288.88,397.2,0.0,0,3.27,82.5,221.2,25.6,39.88,3.34,3.31
+Scenario 2: Monsoon Disruption,"3_Digital_Twin_Predictive_Triage (Risk>=0.45, Model C)",7,5,0,0,2,135.21,56.81,78.4,42.0,42.1,173.76,243.9,0.0,0,3.06,49.6,133.1,29.4,39.88,35.0,3.31
+Scenario 3: Festival Demand Surge,"1_Conventional_Baseline (All Nodes, Model A)",12,8,1,0,3,137.96,85.49,52.47,62.0,63.3,285.66,434.4,36.56,4,3.34,81.6,218.7,24.8,37.13,3.34,9.04
+Scenario 3: Festival Demand Surge,"2_Digital_Twin_Equal_Service (All Nodes, Model C)",12,8,0,0,4,137.96,91.22,46.74,66.1,67.6,288.88,388.8,0.0,0,3.17,82.5,221.2,24.1,37.13,3.34,3.31
+Scenario 3: Festival Demand Surge,"3_Digital_Twin_Predictive_Triage (Risk>=0.45, Model C)",7,5,0,0,2,137.96,59.56,78.4,43.2,44.1,173.76,238.1,0.0,0,2.92,49.6,133.1,27.4,37.13,35.0,3.31
+Scenario 4: Industrial Toxic Leak,"1_Conventional_Baseline (All Nodes, Model A)",12,4,6,0,2,135.21,40.56,94.65,30.0,30.0,121.26,122.2,218.24,32,2.99,34.6,92.9,21.0,60.0,25.4,9.04
+Scenario 4: Industrial Toxic Leak,"2_Digital_Twin_Equal_Service (All Nodes, Model C)",12,6,0,3,3,135.21,63.88,71.33,47.2,47.3,241.96,269.6,0.0,0,3.79,69.1,185.3,29.5,51.64,16.17,3.31
+Scenario 4: Industrial Toxic Leak,"3_Digital_Twin_Predictive_Triage (Risk>=0.45, Model C)",8,4,0,3,1,135.21,45.05,90.16,33.3,33.4,168.42,193.9,0.0,0,3.74,48.1,129.0,39.7,51.64,35.0,3.31

@@ -1,0 +1,17 @@
+Instance_Type,Selected_Model,Explainability_Method,Attribution_Scale,Predicted_Prob,Feature,Transformed_Value,Feature_Contribution
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,weather_Summer Heatwave,0.0,-0.5686
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,fill_pct,-1.858,-0.5546
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,contamination_ratio,-0.888,-0.4073
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,toxic_bio_index,-0.929,-0.3786
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,weather_Heavy Storm,0.0,-0.352
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,methane_voc_ppm,-1.149,-0.341
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,shift_window_Morning Shift,1.0,-0.2528
+Normal_Low_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.0215,weather_Monsoon Rain,0.0,-0.2084
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,weather_Summer Heatwave,1.0,0.7632
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,fill_rate_pct_hr,1.917,0.6336
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,toxic_bio_index,2.091,0.5941
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,fill_pct,1.659,0.5805
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,contamination_ratio,1.407,0.3833
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,shift_window_Morning Shift,0.0,0.2765
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,ewaste_share,-0.914,0.2683
+Adverse_High_Risk_Instance,Gradient Boosting,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),0.9764,methane_voc_ppm,0.334,0.1907

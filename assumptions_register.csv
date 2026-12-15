@@ -1,0 +1,12 @@
+Parameter,Value,Unit,Reference_or_Basis,Year,Classification
+Spatial Grid Span,1008.0,sq km,Medchal-Malkajgiri District Profile (36 km x 28 km schematic),2026,Schematic Network Approximation
+Heavy Compactor Fuel Economy,3.5,km/litre,CPHEEO / Municipal Refuse Compactor Diesel Benchmark,2024,Sourced Engineering Benchmark
+Diesel Emission Factor,2.68,kg CO2/litre,IPCC / India GHG Platform Transport Emission Factor,2024,Sourced Engineering Benchmark
+Ghatkesar Bio-WtE Capacity,60.0,tonnes/day,Hypothetical Decentralised Anaerobic Digestion Hub (Wet Organic Stream),2026,Modelled Infrastructure Assumption
+Keesara E-Waste MRF Wing Capacity,35.0,tonnes/day,Hypothetical Segregated E-Waste & Tech MRF Bay (E-Waste Rules 2022),2026,Modelled Infrastructure Assumption
+Keesara HazMat/Bio-Hazard Bay Capacity,40.0,tonnes/day,Hypothetical Segregated Containment Bay (BMW / Hazardous Rules),2026,Modelled Infrastructure Assumption
+Clean Organic Bio-WtE Yield,480.0,kWh/tonne,MNRE / CPHEEO Biogas-to-Electricity Conversion Range,2024,Sourced Technical Benchmark
+Organic Landfill CO2e Avoidance,420.0,kg CO2e/tonne,CDM / IPCC Methane Avoidance Factor for Anaerobic Digestion,2023,Sourced Lifecycle Factor
+Dry Recyclable CO2e Avoidance,650.0,kg CO2e/tonne,CSTEP / Circular Material Substitution Factor,2023,Sourced Lifecycle Factor
+Contaminated Reject Disposal Cost,950.0,INR/tonne,Modelled Tipping & Secondary Sorting Penalty,2026,Modelling Assumption
+Fleet Daily Tonnage Capacity,135.0,tonnes/day,Fixed Fleet Constraint Held Constant Across Strategies,2026,Controlled Experiment Constant

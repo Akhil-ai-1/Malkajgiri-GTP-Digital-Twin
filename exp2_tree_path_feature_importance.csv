@@ -1,0 +1,21 @@
+Feature,Mean_Abs_Attribution,Explainability_Method,Attribution_Scale,Selected_Model
+weather_Summer Heatwave,0.2915,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+fill_pct,0.2467,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+weather_Heavy Storm,0.1829,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+toxic_bio_index,0.1371,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+contamination_ratio,0.1352,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+fill_rate_pct_hr,0.1285,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+weather_Monsoon Rain,0.1115,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+methane_voc_ppm,0.1034,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+ewaste_share,0.097,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+shift_window_Morning Shift,0.0822,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+demand_regime_Normal,0.0323,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+organic_share,0.0164,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+zone_type_IT Zone,0.005,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+demand_regime_Seasonal Peak,0.0049,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+shift_window_Night Dispatch,0.0041,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+zone_type_Tech Zone,0.0024,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+sensor_dropout_flag,0.0015,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+zone_type_Industry Zone,0.0007,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+day_type_Weekend,0.0004,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting
+zone_type_Market Zone,0.0,Exact Tree-Path Feature Attribution (Saabas Decomposition),Log-Odds Margin Shift (Exact Ensemble Tree-Path Attribution),Gradient Boosting

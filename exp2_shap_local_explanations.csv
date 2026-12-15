@@ -1,0 +1,17 @@
+Instance_Type,Selected_Model,Attribution_Scale,Predicted_Prob,Feature,Transformed_Value,Feature_Contribution
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,contamination_ratio,-1.361,-0.4582
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,ewaste_share,1.034,-0.2095
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,toxic_bio_index,-0.462,0.0986
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,demand_regime_Normal,0.0,0.0829
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,weather_Summer Heatwave,1.0,0.082
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,fill_pct,-0.047,-0.0064
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,zone_type_IT Zone,0.0,0.0
+Normal_Low_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.0,fill_rate_pct_hr,-0.856,0.0
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,fill_pct,1.352,0.2263
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,ewaste_share,-0.493,0.1234
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,weather_Summer Heatwave,1.0,0.1082
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,fill_rate_pct_hr,1.571,0.0507
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,toxic_bio_index,1.952,0.013
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,contamination_ratio,1.696,0.0125
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,zone_type_IT Zone,0.0,0.0
+Adverse_High_Risk_Instance,Decision Tree (CART),Class-1 Probability Shift (Exact Tree-Path Attribution),0.9448,organic_share,-0.291,0.0

@@ -1,0 +1,5 @@
+Simulated_Segregation_Effectiveness_Pct,Clean_Organic_Recovered_Tonnes_Day,Clean_Dry_Recyclables_Tonnes_Day,Residual_Landfill_Rejects_Tonnes_Day,Landfill_Diversion_Rate_Pct,Bio_WtE_Electricity_Yield_kWh_Day,Est_Avoided_Emissions_kg_CO2e_Day,Contamination_Reject_Cost_INR_Day
+40,24.96,13.44,81.6,32.0,11981.0,19219.0,77520.0
+60,37.44,20.16,62.4,48.0,17971.0,28829.0,59280.0
+75,46.8,25.2,48.0,60.0,22464.0,36036.0,45600.0
+80,49.92,26.88,43.2,64.0,23962.0,38438.0,41040.0

@@ -1,0 +1,4 @@
+Routing_Model,Total_OD_Pairs,Paths_Returned_Count,Strictly_Feasible_Count,Infeasible_or_Blocked_Count,Total_Violations_Across_Returned_Paths,Feasible_Routes_Mean_Dist_km,Feasible_Routes_Mean_ETA_min,Feasible_Routes_Mean_Risk_Pct
+Model_A_Shortest_Distance,5,5,1,4,9,22.75,27.4,18.6
+Model_B_Traffic_Aware,5,3,3,2,0,19.76,25.0,45.3
+Model_C_Multi_Constraint,5,3,3,2,0,19.76,25.0,45.3

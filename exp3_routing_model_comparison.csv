@@ -1,0 +1,16 @@
+Origin,Destination,Fleet_Class,Routing_Model,path_found,feasible,violations,path,dist_km,eta_min,avg_risk_pct,max_plume_pct
+MKG,GHK,Bio-Waste-to-Energy Compactor (Heavy),Model_A_Shortest_Distance,True,False,2.0,MKG -> UPL -> MDP -> GHK,15.81,28.5,66.7,65.0
+MKG,GHK,Bio-Waste-to-Energy Compactor (Heavy),Model_B_Traffic_Aware,False,False,,NO_FEASIBLE_PATH,,,,
+MKG,GHK,Bio-Waste-to-Energy Compactor (Heavy),Model_C_Multi_Constraint,False,False,,NO_FEASIBLE_PATH,,,,
+BAL,KSR,Industrial Toxic & HazMat Containment Rig,Model_A_Shortest_Distance,True,False,2.0,BAL -> MKG -> KPR -> KSR,18.28,34.2,81.7,100.0
+BAL,KSR,Industrial Toxic & HazMat Containment Rig,Model_B_Traffic_Aware,True,True,0.0,BAL -> ALW -> KPR -> KSR,18.52,28.6,68.4,100.0
+BAL,KSR,Industrial Toxic & HazMat Containment Rig,Model_C_Multi_Constraint,True,True,0.0,BAL -> ALW -> KPR -> KSR,18.52,28.6,68.4,100.0
+KKP,KSR,E-Waste & Tech Recycling Van,Model_A_Shortest_Distance,True,False,4.0,KKP -> BAL -> MKG -> KPR -> KSR,21.38,44.1,86.0,100.0
+KKP,KSR,E-Waste & Tech Recycling Van,Model_B_Traffic_Aware,False,False,,NO_FEASIBLE_PATH,,,,
+KKP,KSR,E-Waste & Tech Recycling Van,Model_C_Multi_Constraint,False,False,,NO_FEASIBLE_PATH,,,,
+UPL,KSR,Bio-Hazard & Odor Response Unit,Model_A_Shortest_Distance,True,False,1.0,UPL -> MKG -> KPR -> KSR,16.65,27.3,74.0,65.0
+UPL,KSR,Bio-Hazard & Odor Response Unit,Model_B_Traffic_Aware,True,True,0.0,UPL -> MDP -> GHK -> KSR,18.01,19.1,48.8,48.0
+UPL,KSR,Bio-Hazard & Odor Response Unit,Model_C_Multi_Constraint,True,True,0.0,UPL -> MDP -> GHK -> KSR,18.01,19.1,48.8,48.0
+MED,GHK,Bio-Waste-to-Energy Compactor (Heavy),Model_A_Shortest_Distance,True,True,0.0,MED -> SHM -> KSR -> GHK,22.75,27.4,18.6,0.0
+MED,GHK,Bio-Waste-to-Energy Compactor (Heavy),Model_B_Traffic_Aware,True,True,0.0,MED -> SHM -> KSR -> GHK,22.75,27.4,18.6,0.0
+MED,GHK,Bio-Waste-to-Energy Compactor (Heavy),Model_C_Multi_Constraint,True,True,0.0,MED -> SHM -> KSR -> GHK,22.75,27.4,18.6,0.0
