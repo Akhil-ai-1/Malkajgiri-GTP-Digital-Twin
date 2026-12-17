@@ -22,7 +22,7 @@ from sklearn.svm import LinearSVC
 from sklearn.tree import DecisionTreeClassifier
 
 # ==============================================================================
-# PAGE CONFIG & MUNICIPAL CONTROL TOWER THEME (DEEP SLATE / EMERALD / GOLD)
+# PAGE CONFIG & MUNICIPAL CONTROL TOWER THEME (CRISP WHITE & GOLD)
 # ==============================================================================
 st.set_page_config(
     page_title="Malkajgiri Municipal Corporation | Smart Circular Recovery & HazMat Control Tower",
@@ -34,23 +34,20 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    /* O2Labs Crisp White & Rainbow Polka-Dot Theme */
+    /* Crisp White & Warm Gold Municipal Theme */
     .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
         background-color: #FFFFFF !important;
         background-image:
-            radial-gradient(rgba(0, 102, 204, 0.22) 2.2px, transparent 2.2px),
-            radial-gradient(rgba(16, 185, 129, 0.22) 2.0px, transparent 2.0px),
-            radial-gradient(rgba(245, 158, 11, 0.22) 2.0px, transparent 2.0px),
-            radial-gradient(rgba(236, 72, 153, 0.20) 1.8px, transparent 1.8px),
-            radial-gradient(rgba(139, 92, 246, 0.20) 1.8px, transparent 1.8px);
-        background-size: 64px 64px;
-        background-position: 0 0, 32px 16px, 16px 44px, 48px 36px, 10px 22px;
+            radial-gradient(rgba(217, 119, 6, 0.14) 1.5px, transparent 1.5px),
+            radial-gradient(rgba(245, 158, 11, 0.12) 1.2px, #FFFFFF 1.2px);
+        background-size: 36px 36px;
+        background-position: 0 0, 18px 18px;
         color: #0F172A !important;
     }
     [data-testid="stHeader"] {
         background-image: none !important;
-        background-color: rgba(255, 255, 255, 0.94) !important;
-        border-bottom: 1px solid #E2E8F0 !important;
+        background-color: rgba(255, 253, 247, 0.95) !important;
+        border-bottom: 1px solid #FDE68A !important;
     }
     p, span, label, div, li,
     [data-testid="stMarkdownContainer"] p,
@@ -63,48 +60,54 @@ st.markdown(
         color: #0F172A !important;
     }
     [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p {
-        color: #475569 !important;
-        font-weight: 600 !important;
+        color: #78350F !important;
+        font-weight: 700 !important;
     }
     [data-testid="stMetricValue"], [data-testid="stMetricValue"] div {
-        color: #0066CC !important;
+        color: #B45309 !important;
         font-weight: 800 !important;
     }
+    /* Metric Delta Pills */
     [data-testid="stMetricDelta"], [data-testid="stMetricDelta"] > div {
-        background-color: #EFF6FF !important;
-        color: #0066CC !important;
-        border: 1px solid #BFDBFE !important;
+        background-color: #FFFBEB !important;
+        color: #92400E !important;
+        border: 1px solid #F59E0B !important;
         border-radius: 999px !important;
         padding: 2px 10px !important;
     }
     [data-testid="stMetricDelta"] svg {
-        fill: #0066CC !important;
+        fill: #B45309 !important;
     }
+    /* Buttons (White & Gold) */
     .stButton > button, button[kind="secondary"], button[kind="primary"] {
-        background-color: #0066CC !important;
-        color: #FFFFFF !important;
-        border: 1.5px solid #0052A3 !important;
+        background-color: #FFFBEB !important;
+        color: #78350F !important;
+        border: 1.5px solid #D97706 !important;
         border-radius: 999px !important;
         font-weight: 700 !important;
-        box-shadow: 0 4px 12px rgba(0, 102, 204, 0.18) !important;
+        box-shadow: 0 3px 10px rgba(217, 119, 6, 0.12) !important;
     }
     .stButton > button p, button[kind="primary"] p, button[kind="secondary"] p {
-        color: #FFFFFF !important;
+        color: #78350F !important;
     }
     .stButton > button:hover {
-        background-color: #0052A3 !important;
-        border-color: #10B981 !important;
+        background-color: #F59E0B !important;
+        border-color: #92400E !important;
         color: #FFFFFF !important;
     }
+    .stButton > button:hover p {
+        color: #FFFFFF !important;
+    }
+    /* Selectbox, Dropdown Popover Menu & Time/Text Inputs */
     [data-baseweb="select"] > div,
     [data-baseweb="input"] > div,
     input {
         background-color: #FFFFFF !important;
         color: #0F172A !important;
-        border-color: #CBD5E1 !important;
+        border-color: #FCD34D !important;
     }
     [data-baseweb="select"] svg {
-        fill: #0066CC !important;
+        fill: #B45309 !important;
     }
     [data-baseweb="popover"],
     [data-baseweb="popover"] > div,
@@ -115,35 +118,35 @@ st.markdown(
     }
     ul[role="listbox"] li:hover,
     ul[role="listbox"] li[aria-selected="true"] {
-        background-color: #EFF6FF !important;
-        color: #0066CC !important;
+        background-color: #FEF3C7 !important;
+        color: #78350F !important;
     }
     button[data-baseweb="tab"] p {
         color: #475569 !important;
         font-weight: 600 !important;
     }
     button[data-baseweb="tab"][aria-selected="true"] p {
-        color: #0066CC !important;
+        color: #B45309 !important;
         font-weight: 800 !important;
     }
     [data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
         color: #475569 !important;
     }
     section[data-testid="stSidebar"] {
-        background-color: #F8FAFC !important;
-        border-right: 1px solid #E2E8F0 !important;
+        background-color: #FFFDF7 !important;
+        border-right: 1.5px solid #FDE68A !important;
     }
 
-    /* O2Labs Clean Welcome Portal */
+    /* Clean White & Gold Welcome Portal */
     .welcome-portal {
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(248, 250, 252, 0.98) 100%);
-        border: 2px solid #0066CC;
+        background: linear-gradient(180deg, #FFFFFF 0%, #FFFBEB 100%);
+        border: 2px solid #D97706;
         border-radius: 22px;
         padding: 42px 32px 34px 32px;
         margin: 16px auto 18px auto;
         max-width: 980px;
         text-align: center;
-        box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+        box-shadow: 0 18px 42px rgba(180, 83, 9, 0.10);
     }
     .welcome-kicker {
         display: inline-block;
@@ -153,9 +156,9 @@ st.markdown(
         font-weight: 700;
         letter-spacing: 1.4px;
         text-transform: uppercase;
-        background: #EFF6FF;
-        border: 1px solid #93C5FD;
-        color: #0066CC !important;
+        background: #FEF3C7;
+        border: 1px solid #F59E0B;
+        color: #92400E !important;
         margin-bottom: 14px;
     }
     .welcome-headline {
@@ -167,10 +170,10 @@ st.markdown(
         line-height: 1.15;
     }
     .welcome-emerald {
-        color: #0066CC !important;
+        color: #B45309 !important;
     }
     .welcome-gold {
-        color: #10B981 !important;
+        color: #D97706 !important;
     }
     .welcome-sub {
         font-size: 1.04rem;
@@ -187,8 +190,8 @@ st.markdown(
         margin-bottom: 8px;
     }
     .welcome-pill {
-        background: #F8FAFC;
-        border: 1px solid #CBD5E1;
+        background: #FFFFFF;
+        border: 1px solid #FCD34D;
         border-radius: 10px;
         padding: 8px 14px;
         font-size: 0.84rem;
@@ -197,13 +200,13 @@ st.markdown(
 
     /* Active Municipal Control Tower Cards */
     .hero-banner {
-        background: linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 65%, #ECFDF5 100%);
-        border: 1.5px solid #BFDBFE;
-        border-left: 6px solid #0066CC;
+        background: linear-gradient(135deg, #FFFFFF 0%, #FFFBEB 75%, #FEF3C7 100%);
+        border: 1.5px solid #F59E0B;
+        border-left: 6px solid #D97706;
         border-radius: 14px;
         padding: 15px 22px;
         margin-bottom: 14px;
-        box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+        box-shadow: 0 6px 20px rgba(180, 83, 9, 0.08);
     }
     .hero-title {
         font-size: 1.55rem;
@@ -218,34 +221,34 @@ st.markdown(
         margin-top: 4px;
     }
     .eta-card {
-        background: linear-gradient(135deg, #EFF6FF 0%, #ECFDF5 100%);
-        border: 1px solid #93C5FD;
-        border-left: 5px solid #0066CC;
+        background: linear-gradient(135deg, #FFFBEB 0%, #FFFFFF 100%);
+        border: 1.5px solid #F59E0B;
+        border-left: 5px solid #D97706;
         border-radius: 12px;
         padding: 12px 16px;
         margin-bottom: 12px;
     }
     .emergency-card {
         background: linear-gradient(135deg, #FEF2F2 0%, #FFFBEB 100%);
-        border: 1.5px solid #EF4444;
-        border-left: 6px solid #DC2626;
+        border: 1.5px solid #DC2626;
+        border-left: 6px solid #D97706;
         border-radius: 12px;
         padding: 14px 18px;
         margin-bottom: 14px;
-        box-shadow: 0 6px 20px rgba(239, 68, 68, 0.12);
+        box-shadow: 0 6px 20px rgba(220, 38, 38, 0.12);
     }
     .cockpit-card {
-        background: #FFFFFF;
-        border: 1px solid #CBD5E1;
+        background: #FFFDF7;
+        border: 1px solid #FCD34D;
         border-radius: 12px;
         padding: 14px 16px;
         margin-bottom: 10px;
-        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+        box-shadow: 0 4px 12px rgba(180, 83, 9, 0.05);
     }
     .hud-box {
-        background: #F8FAFC;
-        border: 1px solid #CBD5E1;
-        border-left: 5px solid #10B981;
+        background: linear-gradient(180deg, #FFFBEB 0%, #FFFFFF 100%);
+        border: 1.5px solid #F59E0B;
+        border-left: 5px solid #B45309;
         border-radius: 12px;
         padding: 14px 18px;
     }
@@ -255,17 +258,17 @@ st.markdown(
         border-radius: 999px;
         font-size: 0.77rem;
         font-weight: 700;
-        background: #EFF6FF;
-        color: #0066CC !important;
-        border: 1px solid #BFDBFE;
+        background: #FEF3C7;
+        color: #92400E !important;
+        border: 1px solid #F59E0B;
         margin-right: 6px;
         margin-bottom: 4px;
     }
     .author-footer {
         margin-top: 28px;
         padding: 14px 20px;
-        background: #F8FAFC;
-        border-top: 2px solid #0066CC;
+        background: #FFFDF7;
+        border-top: 2px solid #D97706;
         border-radius: 10px;
         text-align: center;
         color: #475569 !important;
@@ -660,11 +663,11 @@ MALKAJGIRI_NODES = {
 ZONE_COLORS = {
     "Market Zone": "#F59E0B",
     "Industry Zone": "#EF4444",
-    "IT Zone": "#38BDF8",
-    "Tech Zone": "#A855F7",
-    "Hospital Area": "#EC4899",
-    "Recovery Hub (Bio-WtE)": "#10B981",
-    "Recovery Hub (E-Waste & HazMat)": "#14B8A6",
+    "IT Zone": "#0284C7",
+    "Tech Zone": "#9333EA",
+    "Hospital Area": "#DB2777",
+    "Recovery Hub (Bio-WtE)": "#059669",
+    "Recovery Hub (E-Waste & HazMat)": "#0D9488",
 }
 
 MALKAJGIRI_EDGES = [
@@ -711,7 +714,7 @@ FLEET_PROFILES = {
         "w_plume": 10.0,
         "speed_mult": 0.90,
         "signal_mult": 1.10,
-        "color": "#10B981",
+        "color": "#059669",
         "target_hub": "GHK",
         "desc": "Hauls high-organic Market & general municipal feedstock to Ghatkesar Bio-WtE Plant for biogas & power generation.",
     },
@@ -723,7 +726,7 @@ FLEET_PROFILES = {
         "w_plume": 10.0,
         "speed_mult": 1.0,
         "signal_mult": 0.95,
-        "color": "#38BDF8",
+        "color": "#0284C7",
         "target_hub": "KSR",
         "desc": "Collects high-value PCBs, batteries & IT hardware from Kukatpally, Bachupally & Kapra for Keesara MRF recycling.",
     },
@@ -735,7 +738,7 @@ FLEET_PROFILES = {
         "w_plume": 6.0,
         "speed_mult": 1.15,
         "signal_mult": 0.50,
-        "color": "#EC4899",
+        "color": "#DB2777",
         "target_hub": "KSR",
         "desc": "Rapid-response sealed containment unit neutralizing hospital biomedical risks & high-methane market odor hotspots.",
     },
@@ -747,7 +750,7 @@ FLEET_PROFILES = {
         "w_plume": 1.5,
         "speed_mult": 1.10,
         "signal_mult": 0.35,
-        "color": "#EF4444",
+        "color": "#DC2626",
         "target_hub": "KSR",
         "desc": "Heavy HazMat rig authorized for Balanagar/Medchal toxic containment & Bhopal-style chemical leak perimeter control.",
     },
@@ -757,16 +760,19 @@ FLEET_PROFILES = {
 @st.cache_data(show_spinner=False)
 def load_district_map_base64(path: str = "input_file_4.png"):
     """Loads the Medchal-Malkajgiri map PNG and encodes it for Plotly background overlay."""
-    try:
-        img = Image.open(path).convert("RGBA")
-        w, h = img.size
-        cropped = img.crop((int(w * 0.04), int(h * 0.02), int(w * 0.96), int(h * 0.96)))
-        buf = io.BytesIO()
-        cropped.save(buf, format="PNG")
-        b64 = base64.b64encode(buf.getvalue()).decode("utf-8")
-        return f"data:image/png;base64,{b64}"
-    except Exception:
-        return None
+    candidates = [path, "Screenshot 2026-12-12 105513.png", "input_file_3.png"]
+    for p in candidates:
+        try:
+            img = Image.open(p).convert("RGBA")
+            w, h = img.size
+            cropped = img.crop((int(w * 0.03), int(h * 0.02), int(w * 0.97), int(h * 0.96)))
+            buf = io.BytesIO()
+            cropped.save(buf, format="PNG")
+            b64 = base64.b64encode(buf.getvalue()).decode("utf-8")
+            return f"data:image/png;base64,{b64}"
+        except Exception:
+            continue
+    return None
 
 
 def compute_node_predictions(
@@ -1116,7 +1122,8 @@ def render_malkajgiri_district_map(
     fig = go.Figure()
 
     map_uri = load_district_map_base64() if show_base_map else None
-    if map_uri:
+    has_map = bool(map_uri)
+    if has_map:
         fig.add_layout_image(
             dict(
                 source=map_uri,
@@ -1127,15 +1134,17 @@ def render_malkajgiri_district_map(
                 sizex=36.0,
                 sizey=28.0,
                 sizing="stretch",
-                opacity=0.26,
+                opacity=0.90,
                 layer="below",
             )
         )
 
+    # Transparent boundary only (no opaque box covering the district map)
     fig.add_shape(
         type="rect", x0=0, y0=0, x1=36.0, y1=28.0,
-        line=dict(color="rgba(52, 211, 153, 0.45)", width=1.6, dash="dot"),
-        fillcolor="rgba(255, 255, 255, 0.15)" if map_uri else "rgba(248, 250, 252, 0.90)",
+        line=dict(color="#B45309", width=1.8, dash="dot"),
+        fillcolor="rgba(0, 0, 0, 0.0)",
+        layer="below",
     )
 
     if emergency_active and leak_origin_id in enriched_nodes:
@@ -1144,33 +1153,36 @@ def render_malkajgiri_district_map(
             type="circle",
             x0=ln["x"] - 8.5, y0=ln["y"] - 8.5,
             x1=ln["x"] + 8.5, y1=ln["y"] + 8.5,
-            line=dict(color="#EF4444", width=2.2, dash="dash"),
-            fillcolor="rgba(239, 68, 68, 0.16)",
+            line=dict(color="#DC2626", width=2.5, dash="dash"),
+            fillcolor="rgba(239, 68, 68, 0.20)",
         )
         fig.add_annotation(
             x=ln["x"], y=ln["y"] + 9.1,
             text=f"☣️ TOXIC PLUME EXCLUSION ({ln['mandal'].upper()})",
             showarrow=False,
-            font=dict(size=10, color="#FCA5A5"),
+            bgcolor="#FEF2F2",
+            bordercolor="#DC2626",
+            borderwidth=1.2,
+            font=dict(size=10, color="#991B1B"),
         )
 
     for e in edge_records:
         n1, n2 = enriched_nodes[e["u"]], enriched_nodes[e["v"]]
         if e["plume_lockdown"]:
-            col = "#EF4444"
-            w = 4.2
+            col = "#DC2626"
+            w = 4.5
             dash_style = "dot"
         elif e["flooded"]:
-            col = "#3B82F6"
-            w = 3.8
+            col = "#1D4ED8"
+            w = 4.2
             dash_style = "dash"
         elif e["edge_risk"] >= 0.65:
-            col = "rgba(245, 158, 11, 0.65)"
-            w = 2.8
+            col = "#D97706"
+            w = 3.2
             dash_style = "solid"
         else:
-            col = "rgba(148, 163, 184, 0.45)"
-            w = 2.4
+            col = "rgba(30, 41, 59, 0.65)"
+            w = 2.6
             dash_style = "solid"
 
         fig.add_trace(go.Scatter(
@@ -1195,7 +1207,7 @@ def render_malkajgiri_district_map(
             y=[enriched_nodes[n]["y"] for n in ap],
             mode="lines",
             name="Alt Bypass #2",
-            line=dict(color="rgba(56, 189, 248, 0.65)", width=3.5, dash="dot"),
+            line=dict(color="#0284C7", width=3.8, dash="dot"),
         ))
 
     if len(naive_path) >= 2:
@@ -1204,7 +1216,7 @@ def render_malkajgiri_district_map(
             y=[enriched_nodes[n]["y"] for n in naive_path],
             mode="lines",
             name="Unprotected Shortest Path",
-            line=dict(color="#94A3B8", width=2.6, dash="dash"),
+            line=dict(color="#64748B", width=3.0, dash="dash"),
         ))
 
     if len(opt_path) >= 2:
@@ -1213,8 +1225,8 @@ def render_malkajgiri_district_map(
             y=[enriched_nodes[n]["y"] for n in opt_path],
             mode="lines+markers",
             name=f"Active Dispatch ({profile['icon']})",
-            line=dict(color=profile["color"], width=6),
-            marker=dict(size=8, color=profile["color"]),
+            line=dict(color=profile["color"], width=6.5),
+            marker=dict(size=9, color=profile["color"], line=dict(color="#0F172A", width=1.5)),
         ))
 
     for zname, zcol in ZONE_COLORS.items():
@@ -1227,12 +1239,12 @@ def render_malkajgiri_district_map(
             mode="markers+text",
             text=[f"{nd['id']} ({nd['mandal']})" for nd in z_nodes],
             textposition="top center",
-            textfont=dict(color="#0F172A", size=9.5),
+            textfont=dict(color="#0F172A", size=9.8),
             marker=dict(
-                size=[16 if nd["zone"].startswith("Recovery Hub") else 12 for nd in z_nodes],
+                size=[16 if nd["zone"].startswith("Recovery Hub") else 12.5 for nd in z_nodes],
                 color=zcol,
                 symbol=["diamond" if nd["zone"].startswith("Recovery Hub") else "circle" for nd in z_nodes],
-                line=dict(color="#060E17", width=1.6),
+                line=dict(color="#0F172A", width=1.8),
             ),
             hoverinfo="text",
             hovertext=[
@@ -1254,7 +1266,7 @@ def render_malkajgiri_district_map(
             mode="markers+text",
             text=[profile["icon"]],
             textfont=dict(size=22),
-            marker=dict(size=26, color="rgba(250, 204, 21, 0.25)", line=dict(color="#FACC15", width=2)),
+            marker=dict(size=28, color="rgba(245, 158, 11, 0.35)", line=dict(color="#B45309", width=2)),
             name="Active Fleet Unit",
         ))
 
@@ -1265,20 +1277,34 @@ def render_malkajgiri_district_map(
             x=0.01,
             y=0.98,
         ),
-        paper_bgcolor="#FFFFFF",
-        plot_bgcolor="#0F172A",
+        paper_bgcolor="#FFFDF7",
+        plot_bgcolor="#FFFFFF",
         height=560,
         margin=dict(l=42, r=18, t=88, b=38),
-        xaxis=dict(range=[0, 36], title="West–East District Span (km)", gridcolor="rgba(148,163,184,0.14)", zeroline=False, color="#334155"),
-        yaxis=dict(range=[0, 28], title="South–North District Span (km)", gridcolor="rgba(148,163,184,0.14)", zeroline=False, color="#334155", scaleanchor="x", scaleratio=1),
+        xaxis=dict(
+            range=[0, 36],
+            title="West–East District Span (km)",
+            gridcolor="rgba(217, 119, 6, 0.14)",
+            zeroline=False,
+            color="#334155",
+        ),
+        yaxis=dict(
+            range=[0, 28],
+            title="South–North District Span (km)",
+            gridcolor="rgba(217, 119, 6, 0.14)",
+            zeroline=False,
+            color="#334155",
+            scaleanchor="x",
+            scaleratio=1,
+        ),
         legend=dict(
             orientation="h",
             yanchor="bottom",
             y=1.01,
             xanchor="left",
             x=0.0,
-            bgcolor="rgba(255, 255, 255, 0.92)",
-            bordercolor="rgba(52, 211, 153, 0.30)",
+            bgcolor="rgba(255, 253, 247, 0.95)",
+            bordercolor="#F59E0B",
             borderwidth=1,
             font=dict(color="#0F172A", size=9.8),
         ),
@@ -1307,7 +1333,7 @@ def render_heading_up_minimap(enriched_nodes: dict, edge_records: list, opt_path
         fig.add_trace(go.Scatter(
             x=r * np.cos(ang), y=r * np.sin(ang),
             mode="lines",
-            line=dict(color="rgba(52, 211, 153, 0.24)", width=1, dash="dot"),
+            line=dict(color="rgba(217, 119, 6, 0.35)", width=1, dash="dot"),
             hoverinfo="skip", showlegend=False,
         ))
 
@@ -1318,7 +1344,7 @@ def render_heading_up_minimap(enriched_nodes: dict, edge_records: list, opt_path
         fig.add_trace(go.Scatter(
             x=[x1, x2], y=[y1, y2],
             mode="lines",
-            line=dict(color="#EF4444" if e["plume_lockdown"] else "rgba(148, 163, 184, 0.35)", width=3),
+            line=dict(color="#DC2626" if e["plume_lockdown"] else "rgba(100, 116, 139, 0.45)", width=3),
             hoverinfo="skip", showlegend=False,
         ))
 
@@ -1329,7 +1355,7 @@ def render_heading_up_minimap(enriched_nodes: dict, edge_records: list, opt_path
             x=[p[0] for p in pts], y=[p[1] for p in pts],
             mode="lines+markers",
             line=dict(color=profile["color"], width=6),
-            marker=dict(size=7, color="#FACC15"),
+            marker=dict(size=7, color="#D97706"),
             hoverinfo="skip", showlegend=False,
         ))
 
@@ -1337,15 +1363,15 @@ def render_heading_up_minimap(enriched_nodes: dict, edge_records: list, opt_path
         x=[0], y=[0],
         mode="markers+text",
         text=["▲"],
-        textfont=dict(size=18, color="#FACC15"),
-        marker=dict(size=16, color="rgba(250, 204, 21, 0.25)", line=dict(color="#FACC15", width=2)),
+        textfont=dict(size=18, color="#B45309"),
+        marker=dict(size=16, color="rgba(245, 158, 11, 0.25)", line=dict(color="#B45309", width=2)),
         hoverinfo="skip", showlegend=False,
     ))
 
     fig.update_layout(
-        title=dict(text="Heading-Up Fleet Radar (10 km Radius)", font=dict(color="#34D399", size=12)),
-        paper_bgcolor="#FFFFFF",
-        plot_bgcolor="#0F172A",
+        title=dict(text="Heading-Up Fleet Radar (10 km Radius)", font=dict(color="#92400E", size=12)),
+        paper_bgcolor="#FFFDF7",
+        plot_bgcolor="#FFFFFF",
         height=235,
         margin=dict(l=8, r=8, t=30, b=8),
         xaxis=dict(range=[-10.5, 10.5], visible=False, scaleanchor="y", scaleratio=1),
@@ -1396,7 +1422,8 @@ if not st.session_state["mmc_entered"]:
         """
         <div class="author-footer">
             ♻️ <b>Malkajgiri Municipal Corporation — Circular Recovery &amp; HazMat Control Tower</b> •
-            Designed by <span style="color:#10B981; font-weight:700;">Karanam Akhil</span> (Roll No.: <b>25LS4005</b>) •
+            Designed by <span style="color:#B45309; font-weight:700;">Karanam Akhil</span> (Roll No.: <b>25LS4005</b>) &amp;
+            <span style="color:#B45309; font-weight:700;">Kumar Shikar</span> (Roll No.: <b>25LS4006</b>) •
             MBA (Logistics &amp; Supply Chain Management), Gati Shakti Vishwavidyalaya
         </div>
         """,
@@ -1526,10 +1553,10 @@ with tab_ops:
                 <div style="font-size:0.82rem; color:#B91C1C; text-transform:uppercase; letter-spacing:1.2px; font-weight:800;">
                     ☣️ LEVEL-3 MUNICIPAL DISASTER CONTINGENCY ACTIVE (BHOPAL-STYLE CHEMICAL/TOXIC RELEASE PROTOCOL)
                 </div>
-                <div style="font-size:1.30rem; font-weight:900; color:#991B1B; margin:4px 0;">
+                <div style="font-size:1.30rem; font-weight:900; color:#7F1D1D; margin:4px 0;">
                     Epicenter: {leak_nd['name']} ({leak_nd['mandal']}) • Wind Drift: {wind_dir}
                 </div>
-                <div style="font-size:0.90rem; color:#7F1D1D;">
+                <div style="font-size:0.90rem; color:#991B1B;">
                     <b>Automated Actions:</b> Plume-exposed corridors sealed for standard waste trucks •
                     Downwind buffer alerts issued for <b>{', '.join(exposed_mandals) if exposed_mandals else 'immediate perimeter'}</b> •
                     Hospital Area (Uppal/Medipally) &amp; Market Zone shielded via northern/eastern orbital bypasses •
@@ -1635,11 +1662,11 @@ with tab_ops:
                 <div class="eta-card">
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
                         <div>
-                            <div style="font-size:0.78rem; color:#0066CC; text-transform:uppercase; letter-spacing:1.1px; font-weight:700;">
+                            <div style="font-size:0.78rem; color:#92400E; text-transform:uppercase; letter-spacing:1.1px; font-weight:700;">
                                 ⏱️ Malkajgiri Municipal Dispatch ETA &amp; Circular Recovery Yield
                             </div>
-                            <div style="font-size:1.80rem; font-weight:900; color:#0066CC;">
-                                {opt_sum['eta_min']} min total &nbsp;•&nbsp; Arrival <span style="color:#10B981;">{arr_str}</span>
+                            <div style="font-size:1.80rem; font-weight:900; color:#B45309;">
+                                {opt_sum['eta_min']} min total &nbsp;•&nbsp; Arrival <span style="color:#0F172A;">{arr_str}</span>
                             </div>
                         </div>
                         <div style="text-align:right; font-size:0.88rem; color:#334155;">
@@ -1684,7 +1711,7 @@ with tab_ops:
                     <div class="cockpit-card">
                         <span class="badge-pill">{profile['icon']} {fleet_choice.split('(')[0].strip()}</span>
                         <span class="badge-pill">🤖 {active_scorer_name.split('(')[0].strip()}</span>
-                        <p style="margin-top:8px; font-size:0.87rem; color:#475569;">
+                        <p style="margin-top:8px; font-size:0.87rem; color:#334155;">
                             <b>Active Mandal Corridor:</b><br>{' → '.join([enriched_nodes[n]['mandal'] for n in opt_path])}
                         </p>
                     </div>
@@ -1729,11 +1756,11 @@ with tab_ops:
                 st.markdown(
                     f"""
                     <div class="hud-box">
-                        <div style="font-size:0.80rem; color:#0066CC; text-transform:uppercase; letter-spacing:1px;">
+                        <div style="font-size:0.80rem; color:#92400E; text-transform:uppercase; letter-spacing:1px; font-weight:700;">
                             Malkajgiri Municipal Fleet HUD • Target Arrival {arr_str}
                         </div>
-                        <div style="font-size:1.70rem; font-weight:800; color:#10B981; margin:4px 0;">
-                            {cmd_txt} &nbsp; <span style="font-size:1.10rem; color:#0066CC;">({seg_km} km)</span>
+                        <div style="font-size:1.70rem; font-weight:800; color:#B45309; margin:4px 0;">
+                            {cmd_txt} &nbsp; <span style="font-size:1.10rem; color:#0F172A;">({seg_km} km)</span>
                         </div>
                         <div style="font-size:0.95rem; color:#0F172A; margin-bottom:10px;">
                             {sub_txt}
@@ -1807,12 +1834,12 @@ with tab_bins:
         fig_e = go.Figure(go.Bar(
             x=bin_df["Mandal"],
             y=bin_df["Energy Yield (kWh)"],
-            marker_color="#10B981",
+            marker_color="#D97706",
         ))
         fig_e.update_layout(
             title="Predicted Biowaste-to-Energy Yield by Mandal (kWh)",
-            paper_bgcolor="#FFFFFF",
-            plot_bgcolor="#0F172A",
+            paper_bgcolor="#FFFDF7",
+            plot_bgcolor="#FFFFFF",
             height=310,
             margin=dict(l=40, r=15, t=42, b=40),
             xaxis=dict(color="#0F172A"),
@@ -1828,8 +1855,8 @@ with tab_bins:
         ))
         fig_m.update_layout(
             title="Methane & Smell/Odor Rising Risk by Mandal (%)",
-            paper_bgcolor="#FFFFFF",
-            plot_bgcolor="#0F172A",
+            paper_bgcolor="#FFFDF7",
+            plot_bgcolor="#FFFFFF",
             height=310,
             margin=dict(l=40, r=15, t=42, b=40),
             xaxis=dict(color="#0F172A"),
@@ -1912,7 +1939,7 @@ with tab_xai:
 
     xr1, xr2 = st.columns([1.05, 1.65])
     with xr1:
-        st_col = "#EF4444" if rf_p >= 0.50 else "#10B981"
+        st_col = "#DC2626" if rf_p >= 0.50 else "#B45309"
         st_lbl = "IMMEDIATE PRIORITY DISPATCH" if rf_p >= 0.50 else "SCHEDULED COLLECTION WINDOW"
         st.markdown(
             f"""
@@ -1935,15 +1962,15 @@ with tab_xai:
             x=c_df["LogOdds_Impact"],
             y=c_df["Feature"],
             orientation="h",
-            marker_color=["#EF4444" if v > 0 else "#10B981" for v in c_df["LogOdds_Impact"]],
+            marker_color=["#DC2626" if v > 0 else "#D97706" for v in c_df["LogOdds_Impact"]],
         ))
         fig_bx.update_layout(
             title=dict(text="XAI Log-Odds Drivers (+ Increases Dispatch Urgency, − Reduces Urgency)", font=dict(color="#0F172A", size=13)),
-            paper_bgcolor="#FFFFFF",
-            plot_bgcolor="#0F172A",
+            paper_bgcolor="#FFFDF7",
+            plot_bgcolor="#FFFFFF",
             height=310,
             margin=dict(l=175, r=20, t=44, b=32),
-            xaxis=dict(color="#334155", gridcolor="rgba(148,163,184,0.16)", zeroline=True, zerolinecolor="rgba(250,204,21,0.35)"),
+            xaxis=dict(color="#334155", gridcolor="rgba(217, 119, 6, 0.14)", zeroline=True, zerolinecolor="rgba(180, 83, 9, 0.40)"),
             yaxis=dict(color="#0F172A", autorange="reversed", tickfont=dict(color="#0F172A", size=11)),
         )
         st.plotly_chart(fig_bx, use_container_width=True)
@@ -1959,11 +1986,11 @@ with tab_ml:
     with mi1:
         z_grp = df_telemetry.groupby("zone_type", as_index=False)["critical_dispatch"].mean()
         z_grp["Pct"] = z_grp["critical_dispatch"] * 100
-        fig_z = go.Figure(go.Bar(x=z_grp["zone_type"], y=z_grp["Pct"], marker_color="#34D399"))
+        fig_z = go.Figure(go.Bar(x=z_grp["zone_type"], y=z_grp["Pct"], marker_color="#D97706"))
         fig_z.update_layout(
             title="Critical Dispatch Rate by Malkajgiri Zone (%)",
-            paper_bgcolor="#FFFFFF",
-            plot_bgcolor="#0F172A",
+            paper_bgcolor="#FFFDF7",
+            plot_bgcolor="#FFFFFF",
             height=300,
             margin=dict(l=45, r=20, t=42, b=35),
             xaxis=dict(color="#0F172A"),
@@ -1974,11 +2001,11 @@ with tab_ml:
     with mi2:
         w_grp = df_telemetry.groupby("weather", as_index=False)["critical_dispatch"].mean()
         w_grp["Pct"] = w_grp["critical_dispatch"] * 100
-        fig_w = go.Figure(go.Bar(x=w_grp["weather"], y=w_grp["Pct"], marker_color="#FACC15"))
+        fig_w = go.Figure(go.Bar(x=w_grp["weather"], y=w_grp["Pct"], marker_color="#B45309"))
         fig_w.update_layout(
             title="Critical Dispatch Rate by Weather Regime (%)",
-            paper_bgcolor="#FFFFFF",
-            plot_bgcolor="#0F172A",
+            paper_bgcolor="#FFFDF7",
+            plot_bgcolor="#FFFFFF",
             height=300,
             margin=dict(l=45, r=20, t=42, b=35),
             xaxis=dict(color="#0F172A"),
@@ -2114,7 +2141,8 @@ st.markdown(
     """
     <div class="author-footer">
         ♻️ <b>Malkajgiri Municipal Corporation — Smart Circular Recovery &amp; HazMat Control Tower</b> •
-        Designed by <span style="color:#10B981; font-weight:700;">Karanam Akhil</span> (Roll No.: <b>25LS4005</b>) •
+        Designed by <span style="color:#B45309; font-weight:700;">Karanam Akhil</span> (Roll No.: <b>25LS4005</b>) &amp;
+        <span style="color:#B45309; font-weight:700;">Kumar Shikar</span> (Roll No.: <b>25LS4006</b>) •
         MBA (Logistics &amp; Supply Chain Management), Gati Shakti Vishwavidyalaya •
         District Spatial Twin (~1,008 km²) • Bio-WtE, E-Waste MRF &amp; Bhopal-Style Contingency Engine
     </div>
